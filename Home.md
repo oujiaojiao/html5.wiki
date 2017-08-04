@@ -15,15 +15,15 @@
 	<body>
 		<menu>
 			<li>
-				<img src="img/FireFox.png" alt="" />
+				
 				<span>Mozilla FireFox</span>
 			</li>
 			<li>
-				<img src="img/Chrome.png" alt="" />
+				
 				<span>Google Chrome</span>
 			</li>
 			<li>
-				<img src="img/Safari.png" alt="" />
+				
 				<span>Safari</span>
 			</li>
 		</menu>
